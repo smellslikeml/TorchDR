@@ -29,6 +29,7 @@ Neighbor Embedding
 
    UMAP
    TSNE
+   OTTSNE
    InfoTSNE
    LargeVis
    SNE
@@ -92,6 +93,7 @@ Other normalized affinity kernels.
    NormalizedStudentAffinity
    SinkhornAffinity
    DoublyStochasticQuadraticAffinity
+   OTFourBlockAffinity
 
 
 Base Classes

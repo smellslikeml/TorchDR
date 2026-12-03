@@ -11,6 +11,7 @@ from .largevis import LargeVis
 from .infotsne import InfoTSNE
 from .sne import SNE
 from .tsne import TSNE
+from .ot_tsne import OTTSNE
 from .cosne import COSNE
 from .tsnekhorn import TSNEkhorn
 from .umap import UMAP
@@ -21,6 +22,7 @@ __all__ = [
     "NegativeSamplingNeighborEmbedding",
     "SNE",
     "TSNE",
+    "OTTSNE",
     "COSNE",
     "InfoTSNE",
     "TSNEkhorn",

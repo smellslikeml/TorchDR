@@ -31,6 +31,7 @@ from .affinity import (
     UMAPAffinity,
     PHATEAffinity,
     PACMAPAffinity,
+    OTFourBlockAffinity,
 )
 from .affinity_matcher import AffinityMatcher
 
@@ -54,6 +55,7 @@ from .neighbor_embedding import (
     NegativeSamplingNeighborEmbedding,
     TSNEkhorn,
     PACMAP,
+    OTTSNE,
 )
 from .spectral_embedding import (
     LocallyLinearEmbedding,
@@ -89,6 +91,7 @@ __all__ = [
     "SymmetricEntropicAffinity",
     "SinkhornAffinity",
     "DoublyStochasticQuadraticAffinity",
+    "OTFourBlockAffinity",
     "UMAPAffinity",
     "DRModule",
     "AffinityMatcher",
@@ -102,6 +105,7 @@ __all__ = [
     "NegativeSamplingNeighborEmbedding",
     "SNE",
     "TSNE",
+    "OTTSNE",
     "COSNE",
     "InfoTSNE",
     "TSNEkhorn",

@@ -12,6 +12,9 @@ Added
 
 - Add dense Laplacian Eigenmaps with configurable affinities and an Iris example
   `PR #391 <https://github.com/TorchDR/TorchDR/pull/391>`_.
+- Add OT-tSNE, an optimal-transport t-SNE variant integrating two batches
+  through a four-block joint affinity built from the balanced entropic OT
+  plan and its SVD spectrum, with its ``OTFourBlockAffinity`` input graph.
 
 Version 0.5 (2026-09-14)
 ------------------------

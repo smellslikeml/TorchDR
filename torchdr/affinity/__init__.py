@@ -26,6 +26,7 @@ from .knn_normalized import (
     UMAPAffinity,
 )
 from .quadratic import DoublyStochasticQuadraticAffinity
+from .ot_four_block import OTFourBlockAffinity
 
 __all__ = [
     "Affinity",
@@ -44,4 +45,5 @@ __all__ = [
     "UMAPAffinity",
     "PACMAPAffinity",
     "PHATEAffinity",
+    "OTFourBlockAffinity",
 ]
